@@ -1,0 +1,14 @@
+Intel Xeon Gold 6548N (Emerald Rapids), GCC 16.2, icelake kernel, gsoc-2018.json, stage 1 only.
+before = simdjson master (carry-less multiplication), after = simdjson PR 3158 (pdep).
+
+nops=0  before GB/s=12.405 mispredictions/pass=7564   after GB/s=10.602 mispredictions/pass=11289
+nops=1  before GB/s=12.562 mispredictions/pass=7234   after GB/s=10.737 mispredictions/pass=11142
+nops=3  before GB/s=12.530 mispredictions/pass=7237   after GB/s=11.460 mispredictions/pass=8216
+nops=6  before GB/s=11.369 mispredictions/pass=10357  after GB/s=11.318 mispredictions/pass=8103
+nops=11 before GB/s=11.252 mispredictions/pass=10320  after GB/s=11.741 mispredictions/pass=7413
+
+Conditional branches per pass (no nops), both versions: 197,175 executed, 121,744 taken.
+
+Alignment flags (-falign-functions=N -falign-loops=N -falign-jumps=N):
+N=32  before GB/s=12.639 mispredictions/pass=7094   after GB/s=10.877 mispredictions/pass=10350
+N=64  before GB/s=12.612 mispredictions/pass=7036   after GB/s=10.890 mispredictions/pass=10213
