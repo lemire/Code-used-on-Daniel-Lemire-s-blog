@@ -1,0 +1,21 @@
+# node v25.9.0  v8 14.1.146.11-node.25
+# Apple M4 Max
+# /^(a+)+$/.test("a".repeat(k) + "b")
+# k  n  median_ms  min_ms  max_ms  ok
+16   7      0.279    0.274    0.298  false
+17   7      0.550    0.538    0.607  false
+18   7      1.120    1.099    1.138  false
+19   7      2.243    2.212    2.258  false
+20   7      4.478    4.461    4.507  false
+21   7      9.348    9.002    9.384  false
+22   7     18.277   17.871   18.473  false
+23   7     35.990   35.404   36.334  false
+24   7     71.622   66.878   80.747  false
+25   5    144.736  135.752  148.573  false
+26   5    288.922  284.514  294.167  false
+27   5    579.905  578.375  584.771  false
+28   3   1171.668 1153.652 1173.307  false
+29   3   2345.584 2338.762 2358.331  false
+30   3   4715.412 4704.408 4726.340  false
+# nested success  len 100000  ok true  median_ms 0.0268
+# flat reject  len 100001  ok false  median_ms 0.0563
