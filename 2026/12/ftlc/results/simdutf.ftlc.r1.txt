@@ -1,0 +1,12 @@
+implementation icelake
+validate_utf8          2897136399 bytes   0.094698 s   30.593 GB/s
+validate_ascii           99981000 bytes   0.000626 s  159.797 GB/s
+validate_utf16le       2895364610 bytes   0.028309 s  102.276 GB/s
+utf8_to_utf16le        2897136399 bytes   0.440778 s    6.573 GB/s
+utf16le_to_utf8        2895364610 bytes   0.260528 s   11.113 GB/s
+base64_encode            99975168 bytes   0.003039 s   32.893 GB/s
+base64_decode           133304292 bytes   0.003003 s   44.388 GB/s
+
+#stderr
+
+#rc 0

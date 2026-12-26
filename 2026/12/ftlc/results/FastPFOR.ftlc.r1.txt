@@ -1,0 +1,166 @@
+# found clusterdynamicsmall
+# dynamic clustered data generation...
+# generated 32 arrays
+# their size is  32768
+#BP32+VariableByte	@BP32+VariableByte	JustCopy	@JustCopy	FastBinaryPacking16+VariableByte	@FastBinaryPacking16+VariableByte	FastBinaryPacking32+VariableByte	@FastBinaryPacking32+VariableByte	FastBinaryPacking8+VariableByte	@FastBinaryPacking8+VariableByte	FastPFor128+VariableByte	@FastPFor128+VariableByte	FastPFor256+VariableByte	@FastPFor256+VariableByte	MaskedVByte	@MaskedVByte	NewPFor<4,Simple16>+VariableByte	@NewPFor<4,Simple16>+VariableByte	OPTPFor<4,Simple16>+VariableByte	@OPTPFor<4,Simple16>+VariableByte	PFor+VariableByte	@PFor+VariableByte	PFor2008+VariableByte	@PFor2008+VariableByte	SIMDBinaryPacking+VariableByte	@SIMDBinaryPacking+VariableByte	SIMDFastPFor128+VariableByte	@SIMDFastPFor128+VariableByte	SIMDFastPFor256+VariableByte	@SIMDFastPFor256+VariableByte	SIMDGroupSimple+VariableByte	@SIMDGroupSimple+VariableByte	SIMDGroupSimple_RingBuf+VariableByte	@SIMDGroupSimple_RingBuf+VariableByte	SIMDNewPFor<4,Simple16>+VariableByte	@SIMDNewPFor<4,Simple16>+VariableByte	SIMDOPTPFor<4,Simple16>+VariableByte	@SIMDOPTPFor<4,Simple16>+VariableByte	SIMDPFor+VariableByte	@SIMDPFor+VariableByte	SIMDSimplePFor+VariableByte	@SIMDSimplePFor+VariableByte	Simple16	@Simple16	Simple8b	@Simple8b	Simple8b_RLE	@Simple8b_RLE	Simple9	@Simple9	Simple9_RLE	@Simple9_RLE	SimplePFor+VariableByte	@SimplePFor+VariableByte	streamvbyte	@streamvbyte	VariableByte	@VariableByte	VarIntG8IU	@VarIntG8IU	varintgb	@varintgb	VByte	@VByte	VSEncoding	@VSEncoding	
+# for each scheme we give compression speed (million int./s) decompression speed and bits per integer
+14	1722	1783	15.15		2036	2005	16.22		3567	3603	32		5433	5323	32		1155	1239	15.58		1355	1396	16.68		1820	1849	15.15		2101	1997	16.22		632.1	739.5	16.61		762	915	18		349.3	1697	14.74		405	1910	16.13		380.2	1913	14.74		406.9	2136	16.15		334.6	1008	17.12		688	1242	20.73		164	1702	15.61		164.5	2136	17.55		6.091	832.2	14.81		7.032	724.7	16.59		573	2222	17.64		515.5	2217	19.29		462.9	2185	17.64		425	2341	19.29		3869	3827	15.57		5217	4297	16.55		412	2533	14.74		485	3197	16.13		441.5	2987	14.74		498.4	3567	16.15		382.6	1517	18.56		362.1	1789	22.7		358.2	1526	19		325.1	1649	23.01		161.9	2372	15.61		165.8	3267	17.55		6.097	982.7	14.81		7.073	833.5	16.59		647.3	3449	17.64		583.8	3758	19.29		395.7	2602	14.73		460.5	3039	16.13		161.6	326.2	20.24		268.1	506.3	25.77		278.7	811.6	16.22		462.5	1071	18.18		135.9	1306	16.22		165.5	1291	18.18		211.9	336.8	20.33		346	497.4	25.79		98.76	673	20.33		101.2	553	25.79		359.3	1727	14.73		395.2	1924	16.13		413.6	3628	17.25		488.8	3869	19.94		327.5	272.4	17.12		664.9	435.5	20.73		233.6	2093	17.8		243	2383	22.41		511.8	933.7	17.25		591.1	1046	19.94		330.6	318	17.12		727.2	561.6	20.73		15.42	1113	16.46		20.47	1303	18.15		
+# generated 1 arrays
+# their size is  1048576
+#BP32+VariableByte	@BP32+VariableByte	JustCopy	@JustCopy	FastBinaryPacking16+VariableByte	@FastBinaryPacking16+VariableByte	FastBinaryPacking32+VariableByte	@FastBinaryPacking32+VariableByte	FastBinaryPacking8+VariableByte	@FastBinaryPacking8+VariableByte	FastPFor128+VariableByte	@FastPFor128+VariableByte	FastPFor256+VariableByte	@FastPFor256+VariableByte	MaskedVByte	@MaskedVByte	NewPFor<4,Simple16>+VariableByte	@NewPFor<4,Simple16>+VariableByte	OPTPFor<4,Simple16>+VariableByte	@OPTPFor<4,Simple16>+VariableByte	PFor+VariableByte	@PFor+VariableByte	PFor2008+VariableByte	@PFor2008+VariableByte	SIMDBinaryPacking+VariableByte	@SIMDBinaryPacking+VariableByte	SIMDFastPFor128+VariableByte	@SIMDFastPFor128+VariableByte	SIMDFastPFor256+VariableByte	@SIMDFastPFor256+VariableByte	SIMDGroupSimple+VariableByte	@SIMDGroupSimple+VariableByte	SIMDGroupSimple_RingBuf+VariableByte	@SIMDGroupSimple_RingBuf+VariableByte	SIMDNewPFor<4,Simple16>+VariableByte	@SIMDNewPFor<4,Simple16>+VariableByte	SIMDOPTPFor<4,Simple16>+VariableByte	@SIMDOPTPFor<4,Simple16>+VariableByte	SIMDPFor+VariableByte	@SIMDPFor+VariableByte	SIMDSimplePFor+VariableByte	@SIMDSimplePFor+VariableByte	Simple16	@Simple16	Simple8b	@Simple8b	Simple8b_RLE	@Simple8b_RLE	Simple9	@Simple9	Simple9_RLE	@Simple9_RLE	SimplePFor+VariableByte	@SimplePFor+VariableByte	streamvbyte	@streamvbyte	VariableByte	@VariableByte	VarIntG8IU	@VarIntG8IU	varintgb	@varintgb	VByte	@VByte	VSEncoding	@VSEncoding	
+# for each scheme we give compression speed (million int./s) decompression speed and bits per integer
+9	1824	1913	10.1		2106	2028	11.16		3287	3484	32		4681	4702	32		1242	1348	10.47		1404	1547	11.77		1836	1945	10.1		2097	2056	11.16		702.8	776.7	11.41		824.4	893.9	13.26		376.8	1889	9.67		393.8	2009	11		403.9	2093	9.618		389.2	2217	10.94		508	1748	12.02		912.6	1820	14.08		194.3	1533	9.908		185.9	1636	11.31		9.335	1014	9.646		10.77	1456	11.18		569.3	2356	11.22		525.1	2497	12.63		457.5	2362	11.19		430.3	2717	12.63		3913	3813	10.43		5269	4228	11.39		452.9	2929	9.671		476.6	3461	11		477.3	3236	9.618		476.2	3507	10.95		502.7	2189	12.02		550.7	2479	13.28		488.8	2166	12.66		502.2	2842	13.88		190.2	2056	9.908		183	2325	11.31		9.32	1231	9.646		10.75	2085	11.18		629.4	3666	11.22		587.8	4178	12.63		422.8	2889	9.66		447.7	3236	10.99		315.6	1112	10.19		443.4	1160	11.93		176	1657	10.19		213	1574	11.93		141.4	1062	11.67		183.2	990.2	13.11		373.8	1896	9.66		389.5	1931	10.99		378.1	3666	13.21		678.7	4877	15.25		469.4	403.3	12.02		972.7	523	14.08		232.1	1745	13.01		351.6	2675	14.97		488.2	1205	13.21		857.4	1129	15.25		505.6	454.7	12.02		840.2	648.9	14.08		13.17	1099	10.99		17.19	1372	12.71		
+# building summary 
+###################
+#test 1 of 2
+#wall clock (delta mis, comp mis, decomp mis, idelta mis, bits per int)
+#
+#BP32+VariableByte                        	 -1 	 1722 	 1783 	 -1 	 15.15
+#@BP32+VariableByte                       	 -1 	 2036 	 2005 	 -1 	 16.22
+#JustCopy                                 	 -1 	 3567 	 3603 	 -1 	 32
+#@JustCopy                                	 -1 	 5433 	 5323 	 -1 	 32
+#FastBinaryPacking16+VariableByte         	 -1 	 1155 	 1239 	 -1 	 15.58
+#@FastBinaryPacking16+VariableByte        	 -1 	 1355 	 1396 	 -1 	 16.68
+#FastBinaryPacking32+VariableByte         	 -1 	 1820 	 1849 	 -1 	 15.15
+#@FastBinaryPacking32+VariableByte        	 -1 	 2101 	 1997 	 -1 	 16.22
+#FastBinaryPacking8+VariableByte          	 -1 	 632.1 	 739.5 	 -1 	 16.61
+#@FastBinaryPacking8+VariableByte         	 -1 	 762 	 915 	 -1 	 18
+#FastPFor128+VariableByte                 	 -1 	 349.3 	 1697 	 -1 	 14.74
+#@FastPFor128+VariableByte                	 -1 	 405 	 1910 	 -1 	 16.13
+#FastPFor256+VariableByte                 	 -1 	 380.2 	 1913 	 -1 	 14.74
+#@FastPFor256+VariableByte                	 -1 	 406.9 	 2136 	 -1 	 16.15
+#MaskedVByte                              	 -1 	 334.6 	 1008 	 -1 	 17.12
+#@MaskedVByte                             	 -1 	 688 	 1242 	 -1 	 20.73
+#NewPFor<4,Simple16>+VariableByte         	 -1 	 164 	 1702 	 -1 	 15.61
+#@NewPFor<4,Simple16>+VariableByte        	 -1 	 164.5 	 2136 	 -1 	 17.55
+#OPTPFor<4,Simple16>+VariableByte         	 -1 	 6.091 	 832.2 	 -1 	 14.81
+#@OPTPFor<4,Simple16>+VariableByte        	 -1 	 7.032 	 724.7 	 -1 	 16.59
+#PFor+VariableByte                        	 -1 	 573 	 2222 	 -1 	 17.64
+#@PFor+VariableByte                       	 -1 	 515.5 	 2217 	 -1 	 19.29
+#PFor2008+VariableByte                    	 -1 	 462.9 	 2185 	 -1 	 17.64
+#@PFor2008+VariableByte                   	 -1 	 425 	 2341 	 -1 	 19.29
+#SIMDBinaryPacking+VariableByte           	 -1 	 3869 	 3827 	 -1 	 15.57
+#@SIMDBinaryPacking+VariableByte          	 -1 	 5217 	 4297 	 -1 	 16.55
+#SIMDFastPFor128+VariableByte             	 -1 	 412 	 2533 	 -1 	 14.74
+#@SIMDFastPFor128+VariableByte            	 -1 	 485 	 3197 	 -1 	 16.13
+#SIMDFastPFor256+VariableByte             	 -1 	 441.5 	 2987 	 -1 	 14.74
+#@SIMDFastPFor256+VariableByte            	 -1 	 498.4 	 3567 	 -1 	 16.15
+#SIMDGroupSimple+VariableByte             	 -1 	 382.6 	 1517 	 -1 	 18.56
+#@SIMDGroupSimple+VariableByte            	 -1 	 362.1 	 1789 	 -1 	 22.7
+#SIMDGroupSimple_RingBuf+VariableByte     	 -1 	 358.2 	 1526 	 -1 	 19
+#@SIMDGroupSimple_RingBuf+VariableByte    	 -1 	 325.1 	 1649 	 -1 	 23.01
+#SIMDNewPFor<4,Simple16>+VariableByte     	 -1 	 161.9 	 2372 	 -1 	 15.61
+#@SIMDNewPFor<4,Simple16>+VariableByte    	 -1 	 165.8 	 3267 	 -1 	 17.55
+#SIMDOPTPFor<4,Simple16>+VariableByte     	 -1 	 6.097 	 982.7 	 -1 	 14.81
+#@SIMDOPTPFor<4,Simple16>+VariableByte    	 -1 	 7.073 	 833.5 	 -1 	 16.59
+#SIMDPFor+VariableByte                    	 -1 	 647.3 	 3449 	 -1 	 17.64
+#@SIMDPFor+VariableByte                   	 -1 	 583.8 	 3758 	 -1 	 19.29
+#SIMDSimplePFor+VariableByte              	 -1 	 395.7 	 2602 	 -1 	 14.73
+#@SIMDSimplePFor+VariableByte             	 -1 	 460.5 	 3039 	 -1 	 16.13
+#Simple16                                 	 -1 	 161.6 	 326.2 	 -1 	 20.24
+#@Simple16                                	 -1 	 268.1 	 506.3 	 -1 	 25.77
+#Simple8b                                 	 -1 	 278.7 	 811.6 	 -1 	 16.22
+#@Simple8b                                	 -1 	 462.5 	 1071 	 -1 	 18.18
+#Simple8b_RLE                             	 -1 	 135.9 	 1306 	 -1 	 16.22
+#@Simple8b_RLE                            	 -1 	 165.5 	 1291 	 -1 	 18.18
+#Simple9                                  	 -1 	 211.9 	 336.8 	 -1 	 20.33
+#@Simple9                                 	 -1 	 346 	 497.4 	 -1 	 25.79
+#Simple9_RLE                              	 -1 	 98.76 	 673 	 -1 	 20.33
+#@Simple9_RLE                             	 -1 	 101.2 	 553 	 -1 	 25.79
+#SimplePFor+VariableByte                  	 -1 	 359.3 	 1727 	 -1 	 14.73
+#@SimplePFor+VariableByte                 	 -1 	 395.2 	 1924 	 -1 	 16.13
+#streamvbyte                              	 -1 	 413.6 	 3628 	 -1 	 17.25
+#@streamvbyte                             	 -1 	 488.8 	 3869 	 -1 	 19.94
+#VariableByte                             	 -1 	 327.5 	 272.4 	 -1 	 17.12
+#@VariableByte                            	 -1 	 664.9 	 435.5 	 -1 	 20.73
+#VarIntG8IU                               	 -1 	 233.6 	 2093 	 -1 	 17.8
+#@VarIntG8IU                              	 -1 	 243 	 2383 	 -1 	 22.41
+#varintgb                                 	 -1 	 511.8 	 933.7 	 -1 	 17.25
+#@varintgb                                	 -1 	 591.1 	 1046 	 -1 	 19.94
+#VByte                                    	 -1 	 330.6 	 318 	 -1 	 17.12
+#@VByte                                   	 -1 	 727.2 	 561.6 	 -1 	 20.73
+#VSEncoding                               	 -1 	 15.42 	 1113 	 -1 	 16.46
+#@VSEncoding                              	 -1 	 20.47 	 1303 	 -1 	 18.15
+#
+#
+###################
+#test 2 of 2
+#wall clock (delta mis, comp mis, decomp mis, idelta mis, bits per int)
+#
+#BP32+VariableByte                        	 -1 	 1824 	 1913 	 -1 	 10.1
+#@BP32+VariableByte                       	 -1 	 2106 	 2028 	 -1 	 11.16
+#JustCopy                                 	 -1 	 3287 	 3484 	 -1 	 32
+#@JustCopy                                	 -1 	 4681 	 4702 	 -1 	 32
+#FastBinaryPacking16+VariableByte         	 -1 	 1242 	 1348 	 -1 	 10.47
+#@FastBinaryPacking16+VariableByte        	 -1 	 1404 	 1547 	 -1 	 11.77
+#FastBinaryPacking32+VariableByte         	 -1 	 1836 	 1945 	 -1 	 10.1
+#@FastBinaryPacking32+VariableByte        	 -1 	 2097 	 2056 	 -1 	 11.16
+#FastBinaryPacking8+VariableByte          	 -1 	 702.8 	 776.7 	 -1 	 11.41
+#@FastBinaryPacking8+VariableByte         	 -1 	 824.4 	 893.9 	 -1 	 13.26
+#FastPFor128+VariableByte                 	 -1 	 376.8 	 1889 	 -1 	 9.67
+#@FastPFor128+VariableByte                	 -1 	 393.8 	 2009 	 -1 	 11
+#FastPFor256+VariableByte                 	 -1 	 403.9 	 2093 	 -1 	 9.618
+#@FastPFor256+VariableByte                	 -1 	 389.2 	 2217 	 -1 	 10.94
+#MaskedVByte                              	 -1 	 508 	 1748 	 -1 	 12.02
+#@MaskedVByte                             	 -1 	 912.6 	 1820 	 -1 	 14.08
+#NewPFor<4,Simple16>+VariableByte         	 -1 	 194.3 	 1533 	 -1 	 9.908
+#@NewPFor<4,Simple16>+VariableByte        	 -1 	 185.9 	 1636 	 -1 	 11.31
+#OPTPFor<4,Simple16>+VariableByte         	 -1 	 9.335 	 1014 	 -1 	 9.646
+#@OPTPFor<4,Simple16>+VariableByte        	 -1 	 10.77 	 1456 	 -1 	 11.18
+#PFor+VariableByte                        	 -1 	 569.3 	 2356 	 -1 	 11.22
+#@PFor+VariableByte                       	 -1 	 525.1 	 2497 	 -1 	 12.63
+#PFor2008+VariableByte                    	 -1 	 457.5 	 2362 	 -1 	 11.19
+#@PFor2008+VariableByte                   	 -1 	 430.3 	 2717 	 -1 	 12.63
+#SIMDBinaryPacking+VariableByte           	 -1 	 3913 	 3813 	 -1 	 10.43
+#@SIMDBinaryPacking+VariableByte          	 -1 	 5269 	 4228 	 -1 	 11.39
+#SIMDFastPFor128+VariableByte             	 -1 	 452.9 	 2929 	 -1 	 9.671
+#@SIMDFastPFor128+VariableByte            	 -1 	 476.6 	 3461 	 -1 	 11
+#SIMDFastPFor256+VariableByte             	 -1 	 477.3 	 3236 	 -1 	 9.618
+#@SIMDFastPFor256+VariableByte            	 -1 	 476.2 	 3507 	 -1 	 10.95
+#SIMDGroupSimple+VariableByte             	 -1 	 502.7 	 2189 	 -1 	 12.02
+#@SIMDGroupSimple+VariableByte            	 -1 	 550.7 	 2479 	 -1 	 13.28
+#SIMDGroupSimple_RingBuf+VariableByte     	 -1 	 488.8 	 2166 	 -1 	 12.66
+#@SIMDGroupSimple_RingBuf+VariableByte    	 -1 	 502.2 	 2842 	 -1 	 13.88
+#SIMDNewPFor<4,Simple16>+VariableByte     	 -1 	 190.2 	 2056 	 -1 	 9.908
+#@SIMDNewPFor<4,Simple16>+VariableByte    	 -1 	 183 	 2325 	 -1 	 11.31
+#SIMDOPTPFor<4,Simple16>+VariableByte     	 -1 	 9.32 	 1231 	 -1 	 9.646
+#@SIMDOPTPFor<4,Simple16>+VariableByte    	 -1 	 10.75 	 2085 	 -1 	 11.18
+#SIMDPFor+VariableByte                    	 -1 	 629.4 	 3666 	 -1 	 11.22
+#@SIMDPFor+VariableByte                   	 -1 	 587.8 	 4178 	 -1 	 12.63
+#SIMDSimplePFor+VariableByte              	 -1 	 422.8 	 2889 	 -1 	 9.66
+#@SIMDSimplePFor+VariableByte             	 -1 	 447.7 	 3236 	 -1 	 10.99
+#Simple16                                 	 -1 	 -1 	 -1 	 -1 	 -1
+#@Simple16                                	 -1 	 -1 	 -1 	 -1 	 -1
+#Simple8b                                 	 -1 	 315.6 	 1112 	 -1 	 10.19
+#@Simple8b                                	 -1 	 443.4 	 1160 	 -1 	 11.93
+#Simple8b_RLE                             	 -1 	 176 	 1657 	 -1 	 10.19
+#@Simple8b_RLE                            	 -1 	 213 	 1574 	 -1 	 11.93
+#Simple9                                  	 -1 	 -1 	 -1 	 -1 	 -1
+#@Simple9                                 	 -1 	 -1 	 -1 	 -1 	 -1
+#Simple9_RLE                              	 -1 	 141.4 	 1062 	 -1 	 11.67
+#@Simple9_RLE                             	 -1 	 183.2 	 990.2 	 -1 	 13.11
+#SimplePFor+VariableByte                  	 -1 	 373.8 	 1896 	 -1 	 9.66
+#@SimplePFor+VariableByte                 	 -1 	 389.5 	 1931 	 -1 	 10.99
+#streamvbyte                              	 -1 	 378.1 	 3666 	 -1 	 13.21
+#@streamvbyte                             	 -1 	 678.7 	 4877 	 -1 	 15.25
+#VariableByte                             	 -1 	 469.4 	 403.3 	 -1 	 12.02
+#@VariableByte                            	 -1 	 972.7 	 523 	 -1 	 14.08
+#VarIntG8IU                               	 -1 	 232.1 	 1745 	 -1 	 13.01
+#@VarIntG8IU                              	 -1 	 351.6 	 2675 	 -1 	 14.97
+#varintgb                                 	 -1 	 488.2 	 1205 	 -1 	 13.21
+#@varintgb                                	 -1 	 857.4 	 1129 	 -1 	 15.25
+#VByte                                    	 -1 	 505.6 	 454.7 	 -1 	 12.02
+#@VByte                                   	 -1 	 840.2 	 648.9 	 -1 	 14.08
+#VSEncoding                               	 -1 	 13.17 	 1099 	 -1 	 10.99
+#@VSEncoding                              	 -1 	 17.19 	 1372 	 -1 	 12.71
+#
+#
+ codec:                                  enc/mis dec/mis bits/i enc(ms) dec(ms)
+
+#stderr
+Input's out of range: 298667266
+Input's out of range: 298667266
+Input's out of range: 298667266
+Input's out of range: 298667266
+
+#rc 0

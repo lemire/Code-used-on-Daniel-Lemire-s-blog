@@ -1,0 +1,15 @@
+twitter/dom_parse 4.934 GB/s
+twitter/ondemand_sum 4.945 GB/s
+twitter/partial_tweets 8.367 GB/s
+# twitter checksum 13693999927316416512
+twitter/minify 21.827 GB/s
+# twitter minified 466906
+citm_catalog/dom_parse 4.934 GB/s
+citm_catalog/ondemand_sum 4.790 GB/s
+citm_catalog/minify 21.095 GB/s
+# citm_catalog minified 500299
+# implementation icelake
+
+#stderr
+
+#rc 0

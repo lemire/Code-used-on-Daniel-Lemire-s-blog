@@ -1,0 +1,84 @@
+diff -ru repo/src/arch/x64/codegen.cpp repo_sp/src/arch/x64/codegen.cpp
+--- repo/src/arch/x64/codegen.cpp	2026-12-26 10:23:40.814712582 -0500
++++ repo_sp/src/arch/x64/codegen.cpp	2026-12-26 13:23:53.262341924 -0500
+@@ -3109,7 +3109,9 @@
+             else if (is_xmm(s)) a_.movq_rx(r, s);
+             else a_.mov_rr(r, s, true);
+         } else {
+-            if (is_xmm(r)) xmm_load(r, spill_mem(l));
++            if (is_xmm(r) && has_zmm_ && r < ZMM16 && (v->ty == Ty::V128 || v->ty == Ty::V2F64 || v->ty == Ty::V256))
++                a_.vmovdqu_rm(r, spill_mem(l), v->ty == Ty::V256);
++            else if (is_xmm(r)) xmm_load(r, spill_mem(l));
+             else a_.mov_rm(r, spill_mem(l), w);
+         }
+     }
+diff -ru repo/src/front/parse_stmts.cpp repo_sp/src/front/parse_stmts.cpp
+--- repo/src/front/parse_stmts.cpp	2026-12-26 10:23:40.821084135 -0500
++++ repo_sp/src/front/parse_stmts.cpp	2026-12-26 13:23:53.263432626 -0500
+@@ -717,7 +717,7 @@
+     auto xmm_move = [&](const Op& x, bool load) {
+         u32 size = x.o->e->ty->size;
+         String reg = (size == 64 ? "%zmm" : size == 32 ? "%ymm" : "%xmm") + std::to_string(x.reg), mem = at(x.slot, base);
+-        return String(size == 4 ? "movd " : size == 8 ? "movq " : size == 16 ? "movups " : "vmovups ")
++        return String(size == 4 ? "movd " : size == 8 ? "movq " : "vmovups ")
+             + (load ? mem + ", " + reg : reg + ", " + mem) + "\n";
+     };
+     for (const Op& x : ops) {
+diff -ru repo/src/ir/memory.cpp repo_sp/src/ir/memory.cpp
+--- repo/src/ir/memory.cpp	2026-12-26 10:23:40.834084136 -0500
++++ repo_sp/src/ir/memory.cpp	2026-12-26 13:23:01.069262281 -0500
+@@ -1879,6 +1879,32 @@
+     return changed;
+ }
+ 
++// Reuse a value every predecessor has already loaded (loop headers included)
++// instead of loading it again: the join gets a phi of the earlier loads.
++bool reuse_joined_loads(Function& f) {
++    compute_rpo(f);
++    bool changed = false;
++    Vec<Inst*> vals;
++    for (usize bi = 0; bi < f.blocks.size(); ++bi) {
++        Block* b = f.blocks[bi];
++        if (b->preds.size() < 2 || b->preds.size() > 8) continue;
++        for (usize k = 0; k < b->insts.size() && k < 24; ++k) {
++            Inst* l = b->insts[k];
++            if (l->op == Op::Phi) continue;
++            if (has_side_effects(l->op)) break;
++            if (l->op != Op::Load || (l->ty != Ty::I32 && l->ty != Ty::I64)) continue;
++            vals.assign(b->preds.size(), nullptr);
++            bool all = true;
++            for (usize j = 0; j < b->preds.size() && all; ++j)
++                all = (vals[j] = reload_loaded(l, b->preds[j], b, j)) != nullptr;
++            if (!all) continue;
++            join_fwd_make_phi(b, k, vals);
++            changed = true;
++        }
++    }
++    return changed;
++}
++
+ bool forward_stores_through_joins(Function& f) {
+     bool changed = false;
+     Vec<Inst*> vals;
+diff -ru repo/src/ir/passes.h repo_sp/src/ir/passes.h
+--- repo/src/ir/passes.h	2026-12-26 10:23:40.834084136 -0500
++++ repo_sp/src/ir/passes.h	2026-12-26 13:23:01.069492919 -0500
+@@ -195,6 +195,7 @@
+ bool split_copy_words(Function& f);
+ bool forward_stores_through_joins(Function& f);
+ bool phi_join_reloads(Function& f);
++bool reuse_joined_loads(Function& f);
+ bool load_through_alloca_phis(Function& f);
+ bool merge_zero_stores(Function& f, bool avx2 = false);
+ struct Sroa {
+diff -ru repo/src/ir/pipeline.cpp repo_sp/src/ir/pipeline.cpp
+--- repo/src/ir/pipeline.cpp	2026-12-26 10:23:40.834084136 -0500
++++ repo_sp/src/ir/pipeline.cpp	2026-12-26 13:23:53.261789918 -0500
+@@ -473,6 +473,7 @@
+         if (split_reloaded_copies(f)) eliminate_dead_code(f);
+         if (GATED(loops, reduce_counter_products(f))) eliminate_dead_code(f);
+         GATED(loops, rebase_latch_counters(f));
++        if (reuse_joined_loads(f)) simplify(f), local_value_numbering(m, f), eliminate_dead_code(f);
+         bool exts = false, low_halves = false;
+         fold_load_extensions(f, exts, low_halves);
+         if (exts) fold_extensions(f);

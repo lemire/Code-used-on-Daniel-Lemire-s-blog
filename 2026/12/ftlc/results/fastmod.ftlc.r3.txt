@@ -1,0 +1,15 @@
+timing fastmod_u64 
+timing x modulo mod; 
+timing fastmod_u64 constantmod
+timing x modulo constantmod; 
+timing x & t; 
+
+#stderr
+Time: 156677910
+Time: 287580349
+Time: 157389634
+Time: 102815149
+Time: 76114868
+masking is 2.058440 as fast as fastmod and 3.778241 as fast as modding
+
+#rc 0

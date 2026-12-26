@@ -1,0 +1,41 @@
+testing binary fuse8 size = 10000000 
+It took 0.450696 seconds to build an index over 10000000 values. 
+It took 0.450996 seconds to build an index over 10000000 values. 
+It took 0.451144 seconds to build an index over 10000000 values. 
+It took 0.452377 seconds to build an index over 10000000 values. 
+It took 0.450392 seconds to build an index over 10000000 values. 
+testing buffered xor8 size = 10000000 
+It took 0.713801 seconds to build an index over 10000000 values. 
+It took 0.714103 seconds to build an index over 10000000 values. 
+It took 0.714268 seconds to build an index over 10000000 values. 
+It took 0.714128 seconds to build an index over 10000000 values. 
+It took 0.713510 seconds to build an index over 10000000 values. 
+testing xor8 size = 10000000 
+It took 0.713272 seconds to build an index over 10000000 values. 
+It took 0.714653 seconds to build an index over 10000000 values. 
+It took 0.712907 seconds to build an index over 10000000 values. 
+It took 0.712461 seconds to build an index over 10000000 values. 
+It took 0.713117 seconds to build an index over 10000000 values. 
+testing binary fuse16 size = 10000000 
+It took 0.455275 seconds to build an index over 10000000 values. 
+It took 0.454532 seconds to build an index over 10000000 values. 
+It took 0.452932 seconds to build an index over 10000000 values. 
+It took 0.454103 seconds to build an index over 10000000 values. 
+It took 0.452856 seconds to build an index over 10000000 values. 
+testing buffered xor16 size = 10000000 
+It took 0.715362 seconds to build an index over 10000000 values. 
+It took 0.714379 seconds to build an index over 10000000 values. 
+It took 0.715172 seconds to build an index over 10000000 values. 
+It took 0.714676 seconds to build an index over 10000000 values. 
+It took 0.714715 seconds to build an index over 10000000 values. 
+testing xor16 size = 10000000 
+It took 0.712262 seconds to build an index over 10000000 values. 
+It took 0.712398 seconds to build an index over 10000000 values. 
+It took 0.712078 seconds to build an index over 10000000 values. 
+It took 0.712171 seconds to build an index over 10000000 values. 
+It took 0.712389 seconds to build an index over 10000000 values. 
+
+
+#stderr
+
+#rc 0

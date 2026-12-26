@@ -1,0 +1,98 @@
+== log-uniform widths (mixed 1-4 byte) ==
+  encode    121770 ns/op   16.42 GB/s    4106103690 uints/s  iters=1000  ins=1875256  cyc=424427  IPC=4.42  ins/int=3.75  cyc/int=0.85  br=62559  brmiss=6  cmiss=0
+  decode     96515 ns/op   20.72 GB/s    5180562389 uints/s  iters=1000  ins=1234612  cyc=336483  IPC=3.67  ins/int=2.47  cyc/int=0.67  br=15676  brmiss=3  cmiss=0
+  unpadded    96549 ns/op   20.71 GB/s    5178734063 uints/s  iters=1000  ins=1235121  cyc=336806  IPC=3.67  ins/int=2.47  cyc/int=0.67  br=15815  brmiss=4  cmiss=0
+  branchy    96420 ns/op   20.74 GB/s    5185649251 uints/s  iters=1000  ins=1328355  cyc=336398  IPC=3.95  ins/int=2.66  cyc/int=0.67  br=62551  brmiss=4  cmiss=0
+  cbytes     58667 ns/op   34.09 GB/s    8522671875 uints/s  iters=1000  ins=1000214  cyc=204668  IPC=4.89  ins/int=2.00  cyc/int=0.41  br=62552  brmiss=3  cmiss=0
+  cb0124     93381 ns/op   21.42 GB/s    5354436840 uints/s  iters=1000  ins=968976  cyc=325178  IPC=2.98  ins/int=1.94  cyc/int=0.65  br=31300  brmiss=4  cmiss=0
+  Compressed 2000000 bytes down to 1280599 bytes (ratio = 0.640, 20.49 bits/int).
+
+== full-range uint32_t (mostly 4-byte) ==
+  encode    138915 ns/op   14.40 GB/s    3599311538 uints/s  iters=1000  ins=1875256  cyc=484493  IPC=3.87  ins/int=3.75  cyc/int=0.97  br=62559  brmiss=5  cmiss=3
+  decode    121010 ns/op   16.53 GB/s    4131882483 uints/s  iters=1000  ins=1234612  cyc=421683  IPC=2.93  ins/int=2.47  cyc/int=0.84  br=15676  brmiss=3  cmiss=2
+  unpadded   121081 ns/op   16.52 GB/s    4129474008 uints/s  iters=1000  ins=1235174  cyc=421907  IPC=2.93  ins/int=2.47  cyc/int=0.84  br=15867  brmiss=4  cmiss=1
+  branchy   121014 ns/op   16.53 GB/s    4131741435 uints/s  iters=1000  ins=542097  cyc=421629  IPC=1.29  ins/int=1.08  cyc/int=0.84  br=62551  brmiss=881  cmiss=0
+  cbytes     59058 ns/op   33.86 GB/s    8466206063 uints/s  iters=1000  ins=1000214  cyc=205628  IPC=4.86  ins/int=2.00  cyc/int=0.41  br=62552  brmiss=3  cmiss=0
+  cb0124     93346 ns/op   21.43 GB/s    5356412702 uints/s  iters=1000  ins=968976  cyc=325100  IPC=2.98  ins/int=1.94  cyc/int=0.65  br=31300  brmiss=4  cmiss=0
+  Compressed 2000000 bytes down to 2123055 bytes (ratio = 1.062, 33.97 bits/int).
+
+== four-byte values [2^24,2^32) (4-byte) ==
+  encode    137082 ns/op   14.59 GB/s    3647447819 uints/s  iters=1000  ins=1875256  cyc=477532  IPC=3.93  ins/int=3.75  cyc/int=0.96  br=62559  brmiss=4  cmiss=1
+  decode    120691 ns/op   16.57 GB/s    4142812490 uints/s  iters=1000  ins=1234612  cyc=420707  IPC=2.93  ins/int=2.47  cyc/int=0.84  br=15676  brmiss=3  cmiss=0
+  unpadded   120846 ns/op   16.55 GB/s    4137498269 uints/s  iters=1000  ins=1235174  cyc=420924  IPC=2.93  ins/int=2.47  cyc/int=0.84  br=15867  brmiss=3  cmiss=0
+  branchy   121196 ns/op   16.50 GB/s    4125544034 uints/s  iters=1000  ins=437730  cyc=422283  IPC=1.04  ins/int=0.88  cyc/int=0.84  br=62551  brmiss=4  cmiss=0
+  cbytes     59097 ns/op   33.84 GB/s    8460631430 uints/s  iters=1000  ins=1000214  cyc=205955  IPC=4.86  ins/int=2.00  cyc/int=0.41  br=62552  brmiss=4  cmiss=0
+  cb0124     93233 ns/op   21.45 GB/s    5362935134 uints/s  iters=1000  ins=968976  cyc=325254  IPC=2.98  ins/int=1.94  cyc/int=0.65  br=31300  brmiss=3  cmiss=0
+  Compressed 2000000 bytes down to 2125000 bytes (ratio = 1.062, 34.00 bits/int).
+
+== small values [0,256) (1-byte) ==
+  encode    113934 ns/op   17.55 GB/s    4388491259 uints/s  iters=1000  ins=1875256  cyc=397060  IPC=4.72  ins/int=3.75  cyc/int=0.79  br=62559  brmiss=5  cmiss=0
+  decode     72207 ns/op   27.70 GB/s    6924494687 uints/s  iters=1000  ins=1234612  cyc=251935  IPC=4.90  ins/int=2.47  cyc/int=0.50  br=15676  brmiss=3  cmiss=0
+  unpadded    72249 ns/op   27.68 GB/s    6920511873 uints/s  iters=1000  ins=1235014  cyc=252106  IPC=4.90  ins/int=2.47  cyc/int=0.50  br=15771  brmiss=4  cmiss=0
+  branchy    72296 ns/op   27.66 GB/s    6916058156 uints/s  iters=1000  ins=390855  cyc=252330  IPC=1.55  ins/int=0.78  cyc/int=0.50  br=31301  brmiss=4  cmiss=0
+  cbytes     59305 ns/op   33.72 GB/s    8431002421 uints/s  iters=1000  ins=1000214  cyc=206588  IPC=4.84  ins/int=2.00  cyc/int=0.41  br=62552  brmiss=3  cmiss=0
+  cb0124     93406 ns/op   21.41 GB/s    5352981659 uints/s  iters=1000  ins=968976  cyc=325239  IPC=2.98  ins/int=1.94  cyc/int=0.65  br=31300  brmiss=4  cmiss=0
+  Compressed 2000000 bytes down to 625000 bytes (ratio = 0.312, 10.00 bits/int).
+
+== compressedbytes log-uniform (n=4) ==
+  cbytes        22 ns/op    0.73 GB/s     182070034 uints/s  iters=1000000  ins=304  cyc=258  IPC=1.18  ins/int=76.00  cyc/int=64.44  br=59  brmiss=1  cmiss=0
+  cb0124        22 ns/op    0.73 GB/s     181562649 uints/s  iters=1000000  ins=278  cyc=257  IPC=1.08  ins/int=69.50  cyc/int=64.30  br=55  brmiss=1  cmiss=0
+
+== compressedbytes log-uniform (n=16) ==
+  cbytes        22 ns/op    2.93 GB/s     733062824 uints/s  iters=1000000  ins=246  cyc=259  IPC=0.95  ins/int=15.38  cyc/int=16.17  br=54  brmiss=1  cmiss=0
+  cb0124        24 ns/op    2.62 GB/s     654942513 uints/s  iters=1000000  ins=257  cyc=268  IPC=0.96  ins/int=16.06  cyc/int=16.77  br=51  brmiss=1  cmiss=0
+
+== compressedbytes log-uniform (n=64) ==
+  cbytes        27 ns/op    9.46 GB/s    2364687064 uints/s  iters=1000000  ins=342  cyc=276  IPC=1.24  ins/int=5.34  cyc/int=4.32  br=60  brmiss=1  cmiss=0
+  cb0124        32 ns/op    7.97 GB/s    1991696493 uints/s  iters=1000000  ins=350  cyc=295  IPC=1.19  ins/int=5.47  cyc/int=4.61  br=54  brmiss=1  cmiss=0
+
+== compressedbytes log-uniform (n=1024) ==
+  cbytes       127 ns/op   32.25 GB/s    8061652939 uints/s  iters=1000000  ins=2262  cyc=626  IPC=3.62  ins/int=2.21  cyc/int=0.61  br=180  brmiss=1  cmiss=0
+  cb0124       197 ns/op   20.82 GB/s    5205841674 uints/s  iters=1000000  ins=2210  cyc=872  IPC=2.54  ins/int=2.16  cyc/int=0.85  br=114  brmiss=1  cmiss=0
+
+== compressedbytes log-uniform (n=50000) ==
+  cbytes      5645 ns/op   35.43 GB/s    8856646915 uints/s  iters=10000  ins=100214  cyc=19894  IPC=5.04  ins/int=2.00  cyc/int=0.40  br=6302  brmiss=3  cmiss=0
+  cb0124      9079 ns/op   22.03 GB/s    5506933251 uints/s  iters=10000  ins=97101  cyc=31824  IPC=3.05  ins/int=1.94  cyc/int=0.64  br=3175  brmiss=3  cmiss=0
+
+== delta: log-uniform widths (mixed 1-4 byte) ==
+  encode    131419 ns/op   15.22 GB/s    3804617201 uints/s  iters=1000  ins=2125259  cyc=457977  IPC=4.64  ins/int=4.25  cyc/int=0.92  br=62559  brmiss=4  cmiss=0
+  decode    114253 ns/op   17.50 GB/s    4376242322 uints/s  iters=1000  ins=1906484  cyc=398088  IPC=4.79  ins/int=3.81  cyc/int=0.80  br=46926  brmiss=5  cmiss=23
+  branchy   114560 ns/op   17.46 GB/s    4364508377 uints/s  iters=1000  ins=1890831  cyc=398972  IPC=4.74  ins/int=3.78  cyc/int=0.80  br=62549  brmiss=4  cmiss=23
+  Compressed 2000000 bytes down to 1280599 bytes (ratio = 0.640, 20.49 bits/int).
+
+== delta: full-range uint32_t (mostly 4-byte) ==
+  encode    137839 ns/op   14.51 GB/s    3627428844 uints/s  iters=1000  ins=2125259  cyc=480577  IPC=4.42  ins/int=4.25  cyc/int=0.96  br=62559  brmiss=4  cmiss=8
+  decode    121062 ns/op   16.52 GB/s    4130126235 uints/s  iters=1000  ins=1906484  cyc=421847  IPC=4.52  ins/int=3.81  cyc/int=0.84  br=46926  brmiss=4  cmiss=14
+  branchy   120041 ns/op   16.66 GB/s    4165233375 uints/s  iters=1000  ins=1270101  cyc=418382  IPC=3.04  ins/int=2.54  cyc/int=0.84  br=62549  brmiss=1120  cmiss=12
+  Compressed 2000000 bytes down to 2123055 bytes (ratio = 1.062, 33.97 bits/int).
+
+== delta: small values [0,256) (1-byte) ==
+  encode    126005 ns/op   15.87 GB/s    3968102488 uints/s  iters=1000  ins=2125259  cyc=439078  IPC=4.84  ins/int=4.25  cyc/int=0.88  br=62559  brmiss=4  cmiss=0
+  decode     71137 ns/op   28.11 GB/s    7028643790 uints/s  iters=1000  ins=875235  cyc=247801  IPC=3.53  ins/int=1.75  cyc/int=0.50  br=31301  brmiss=4  cmiss=0
+  branchy    71190 ns/op   28.09 GB/s    7023434278 uints/s  iters=1000  ins=890831  cyc=248078  IPC=3.59  ins/int=1.78  cyc/int=0.50  br=31299  brmiss=5  cmiss=0
+  Compressed 2000000 bytes down to 625000 bytes (ratio = 0.312, 10.00 bits/int).
+
+== zigzag full-range int32_t (n=4096) ==
+  enc          445 ns/op   36.82 GB/s    9203885540 uints/s  iters=1000000  ins=4306  cyc=1742  IPC=2.47  ins/int=1.05  cyc/int=0.43  br=564  brmiss=2  cmiss=0
+  dec          443 ns/op   36.94 GB/s    9236076575 uints/s  iters=1000000  ins=4822  cyc=1737  IPC=2.78  ins/int=1.18  cyc/int=0.42  br=564  brmiss=2  cmiss=0
+  d-enc       1598 ns/op   10.25 GB/s    2562529264 uints/s  iters=100000  ins=35021  cyc=5765  IPC=6.08  ins/int=8.55  cyc/int=1.41  br=2100  brmiss=2  cmiss=0
+  d-dec       1090 ns/op   15.04 GB/s    3759105782 uints/s  iters=100000  ins=14538  cyc=3990  IPC=3.64  ins/int=3.55  cyc/int=0.97  br=561  brmiss=2  cmiss=0
+
+== zigzag full-range int32_t (n=500000) ==
+  enc       124231 ns/op   16.10 GB/s    4024756859 uints/s  iters=1000  ins=500210  cyc=433308  IPC=1.15  ins/int=1.00  cyc/int=0.87  br=62552  brmiss=4  cmiss=0
+  dec       128225 ns/op   15.60 GB/s    3899387200 uints/s  iters=1000  ins=562714  cyc=447123  IPC=1.26  ins/int=1.13  cyc/int=0.89  br=62552  brmiss=4  cmiss=0
+  d-enc     193079 ns/op   10.36 GB/s    2589614785 uints/s  iters=1000  ins=4250205  cyc=672833  IPC=6.32  ins/int=8.50  cyc/int=1.35  br=250052  brmiss=4  cmiss=0
+  d-dec     135316 ns/op   14.78 GB/s    3695059427 uints/s  iters=1000  ins=1750202  cyc=471574  IPC=3.71  ins/int=3.50  cyc/int=0.94  br=62549  brmiss=4  cmiss=0
+
+== validate log-uniform (n=4096) ==
+  validate       64 ns/op  255.29 GB/s   63822030274 uints/s  iters=1000000  ins=1040  cyc=411  IPC=2.53  ins/int=0.25  cyc/int=0.10  br=128  brmiss=1  cmiss=0
+  val0124       65 ns/op  252.18 GB/s   63045914357 uints/s  iters=1000000  ins=1055  cyc=411  IPC=2.57  ins/int=0.26  cyc/int=0.10  br=131  brmiss=1  cmiss=0
+
+== validate log-uniform (n=500000) ==
+  validate     5384 ns/op  371.47 GB/s   92866410925 uints/s  iters=10000  ins=96680  cyc=18969  IPC=5.10  ins/int=0.19  cyc/int=0.04  br=8467  brmiss=3  cmiss=0
+  val0124     5422 ns/op  368.88 GB/s   92219164747 uints/s  iters=10000  ins=97645  cyc=19112  IPC=5.11  ins/int=0.20  cyc/int=0.04  br=8666  brmiss=4  cmiss=0
+
+
+#stderr
+
+#rc 0

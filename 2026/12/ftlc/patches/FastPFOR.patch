@@ -1,0 +1,93 @@
+diff --git a/headers/simdvariablebyte.h b/headers/simdvariablebyte.h
+index b16a1ec..ad3a85f 100644
+--- a/headers/simdvariablebyte.h
++++ b/headers/simdvariablebyte.h
+@@ -16,6 +16,7 @@
+ namespace FastPForLib {
+ 
+ #ifdef __cplusplus
++} // close namespace
+ extern "C" {
+ #endif
+ size_t masked_vbyte_read_loop_fromcompressedsize(const uint8_t *in,
+@@ -23,6 +24,7 @@ size_t masked_vbyte_read_loop_fromcompressedsize(const uint8_t *in,
+                                                  size_t inputsize);
+ #ifdef __cplusplus
+ }
++namespace FastPForLib {
+ #endif
+ 
+ /**
+diff --git a/headers/streamvariablebyte.h b/headers/streamvariablebyte.h
+index c486fbf..a07a845 100644
+--- a/headers/streamvariablebyte.h
++++ b/headers/streamvariablebyte.h
+@@ -17,6 +17,7 @@ namespace FastPForLib {
+  * StreamVByte is an integer CODEC invented by Nathan Kurz.
+  */
+ 
++} // close namespace
+ extern "C" {
+ size_t svb_encode(uint8_t *out, const uint32_t *in, uint32_t count, int delta,
+                     int type);
+@@ -38,6 +39,7 @@ uint8_t *svb_insert_scalar_d1_init(uint8_t *keyPtr, uint8_t *dataPtr,
+ uint8_t *svb_append_scalar_d1(uint8_t *keyPtr, uint8_t *dataPtr,
+                               size_t sizebytes, size_t count, uint32_t delta);
+ }
++namespace FastPForLib {
+ 
+ /**
+  * Regular StreamVByte (no differential coding)
+diff --git a/headers/synthetic.h b/headers/synthetic.h
+index 5c33286..8c80561 100644
+--- a/headers/synthetic.h
++++ b/headers/synthetic.h
+@@ -33,7 +33,7 @@ generateArray32(uint32_t N, const uint32_t mask = 0xFFFFFFFFU) {
+ 
+ class UniformDataGenerator {
+ public:
+-  UniformDataGenerator(uint32_t seed = static_cast<uint32_t>(time(NULL)))
++  UniformDataGenerator(uint32_t seed = static_cast<uint32_t>(12345))
+       : rand(seed) {}
+   /**
+    * fill the vector with N numbers uniformly picked from  from 0 to Max, not
+@@ -84,7 +84,7 @@ public:
+ class ClusteredDataGenerator {
+ public:
+   UniformDataGenerator unidg;
+-  ClusteredDataGenerator(uint32_t seed = static_cast<uint32_t>(time(NULL)))
++  ClusteredDataGenerator(uint32_t seed = static_cast<uint32_t>(12345))
+       : unidg(seed) {}
+ 
+   // Max value is excluded from range
+@@ -143,7 +143,7 @@ public:
+   std::vector<double> proba;
+ 
+   ZRandom rand;
+-  ZipfianGenerator(uint32_t seed = static_cast<uint32_t>(time(NULL)))
++  ZipfianGenerator(uint32_t seed = static_cast<uint32_t>(12345))
+       : n(0), zetan(0), theta(0), proba(n), rand(seed) {}
+ 
+   void init(int _items, double _zipfianconstant = 1.0) {
+@@ -166,7 +166,7 @@ public:
+   void seed(uint32_t s) { rand.seed(s); }
+ 
+   ZipfianGenerator(int _items, double _zipfianconstant,
+-                   uint32_t seed = static_cast<uint32_t>(time(NULL)))
++                   uint32_t seed = static_cast<uint32_t>(12345))
+       : n(_items), zetan(0), theta(_zipfianconstant), proba(n), rand(seed) {
+     init(_items, _zipfianconstant);
+   }
+diff --git a/headers/util.h b/headers/util.h
+index 0ea3699..f284578 100644
+--- a/headers/util.h
++++ b/headers/util.h
+@@ -125,7 +125,7 @@ __attribute__((const)) inline uint32_t gccbits(const uint64_t v) {
+ #elif defined(__aarch64__)
+     return 64 - __builtin_clzll(v);
+ #else
+-  uint32_t answer;
++  uint64_t answer;
+   __asm__("bsr %1, %0;" : "=r"(answer) : "r"(v));
+   return answer + 1;
+ #endif

@@ -1,0 +1,100 @@
+diff --git a/include/simdbinarypacking.h b/include/simdbinarypacking.h
+index 879064b..a1638f1 100644
+--- a/include/simdbinarypacking.h
++++ b/include/simdbinarypacking.h
+@@ -14,6 +14,7 @@
+ 
+ namespace SIMDCompressionLib {
+ 
++} // close namespace
+ extern "C" {
+ 
+ /* searches "bit" 128-bit vectors from "in" (= 128 encoded integers) for the
+@@ -35,6 +36,7 @@ void simdscand1(__m128i *initOffset, const __m128i *in, uint32_t bit);
+ uint32_t simdselectd1(__m128i *initOffset, const __m128i *in, uint32_t bit,
+                       int slot);
+ }
++namespace SIMDCompressionLib {
+ 
+ template <class DeltaHelper, bool ArrayDispatch> struct SIMDBlockPacker {
+   typedef SIMDDeltaProcessor<DeltaHelper, SIMDBlockSize> DeltaProcessor;
+diff --git a/include/simdvariablebyte.h b/include/simdvariablebyte.h
+index b575c9e..2b13550 100644
+--- a/include/simdvariablebyte.h
++++ b/include/simdvariablebyte.h
+@@ -17,6 +17,7 @@
+ 
+ namespace SIMDCompressionLib {
+ 
++} // close namespace
+ extern "C" {
+ size_t masked_vbyte_read_loop(const uint8_t *in, uint32_t *out,
+                               uint64_t length);
+@@ -37,6 +38,7 @@ uint32_t masked_vbyte_select_delta(const uint8_t *in, uint64_t length,
+ int masked_vbyte_search_delta(const uint8_t *in, uint64_t length, uint32_t prev,
+                               uint32_t key, uint32_t *presult);
+ }
++namespace SIMDCompressionLib {
+ 
+ /**
+  * This is a SIMD-accelerated version that is byte-by-byte format compatible
+diff --git a/include/streamvariablebyte.h b/include/streamvariablebyte.h
+index 56e2019..6079c7c 100644
+--- a/include/streamvariablebyte.h
++++ b/include/streamvariablebyte.h
+@@ -10,6 +10,7 @@ namespace SIMDCompressionLib {
+  * StreamVByte is an integer CODEC invented by Nathan Kurz.
+  */
+ 
++} // close namespace
+ extern "C" {
+ uint64_t svb_encode(uint8_t *out, const uint32_t *in, uint32_t count, int delta,
+                     int type);
+@@ -31,6 +32,7 @@ uint8_t *svb_insert_scalar_d1_init(uint8_t *keyPtr, uint8_t *dataPtr,
+ uint8_t *svb_append_scalar_d1(uint8_t *keyPtr, uint8_t *dataPtr,
+                               size_t sizebytes, size_t count, uint32_t delta);
+ }
++namespace SIMDCompressionLib {
+ 
+ /**
+  * Regular StreamVByte (no differential coding)
+diff --git a/include/synthetic.h b/include/synthetic.h
+index 9325a1c..926cb39 100644
+--- a/include/synthetic.h
++++ b/include/synthetic.h
+@@ -35,7 +35,7 @@ inline vector<uint32_t> generateArray32(uint32_t N,
+ 
+ class UniformDataGenerator {
+ public:
+-  UniformDataGenerator(uint32_t seed = static_cast<uint32_t>(time(NULL)))
++  UniformDataGenerator(uint32_t seed = static_cast<uint32_t>(12345))
+       : rand(seed) {}
+ 
+   void negate(vector<uint32_t> &in, vector<uint32_t> &out, uint32_t Max) {
+@@ -125,7 +125,7 @@ class ClusteredDataGenerator {
+ public:
+   vector<uint32_t> buffer;
+   UniformDataGenerator unidg;
+-  ClusteredDataGenerator(uint32_t seed = static_cast<uint32_t>(time(NULL)))
++  ClusteredDataGenerator(uint32_t seed = static_cast<uint32_t>(12345))
+       : buffer(), unidg(seed) {}
+ 
+   // Max value is excluded from range
+@@ -188,7 +188,7 @@ public:
+   vector<double> proba;
+ 
+   ZRandom rand;
+-  ZipfianGenerator(uint32_t seed = static_cast<uint32_t>(time(NULL)))
++  ZipfianGenerator(uint32_t seed = static_cast<uint32_t>(12345))
+       : n(0), zetan(0), theta(0), proba(n), rand(seed) {}
+ 
+   void init(int _items, double _zipfianconstant = 1.0) {
+@@ -211,7 +211,7 @@ public:
+   void seed(uint32_t s) { rand.seed(s); }
+ 
+   ZipfianGenerator(int _items, double _zipfianconstant,
+-                   uint32_t seed = static_cast<uint32_t>(time(NULL)))
++                   uint32_t seed = static_cast<uint32_t>(12345))
+       : n(_items), zetan(0), theta(_zipfianconstant), proba(n), rand(seed) {
+     init(_items, _zipfianconstant);
+   }

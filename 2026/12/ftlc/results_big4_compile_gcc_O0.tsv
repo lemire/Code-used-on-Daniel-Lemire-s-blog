@@ -1,0 +1,13 @@
+simdjson	gcc-O0	j1	3.486	3.490
+simdutf	gcc-O0	j1	3.753	3.805
+ada	gcc-O0	j1	6.342	6.348
+fast_float	gcc-O0	j1	2.580	2.580
+CRoaring	gcc-O0	j1	4.743	4.743
+FastPFOR	gcc-O0	j1	20.342	20.361
+SIMDCompAndInter	gcc-O0	j1	23.060	23.073
+simdcomp	gcc-O0	j1	9.984	9.985
+streamvbyte	gcc-O0	j1	1.153	1.174
+xor_singleheader	gcc-O0	j1	0.158	0.159
+fastmod	gcc-O0	j1	0.739	0.745
+EWAHBoolArray	gcc-O0	j1	0.865	0.867
+fastbase64	gcc-O0	j1	0.508	0.514

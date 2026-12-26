@@ -1,0 +1,52 @@
+# Using hardware counters
+#### 
+# reading /home/dlemire/ftlcbench/build/gcc/fast_float/benchmarks/data/canada.txt
+#### 
+# read 111126 lines 
+ASCII volume = 1.93374 MB 
+fastfloat (64)                          :  1188.63 MB/s (+/- 1.1 %)    68.31 Mfloat/s      15.31 i/B   279.31 i/f (+/- 0.0 %)      2.80 c/B    51.05 c/f (+/- 0.8 %)      5.47 i/c     44.76 b/f      0.11 bm/f      3.49 GHz 
+fastfloat (64, unpredictable sign)      :   959.72 MB/s (+/- 3.0 %)    55.15 Mfloat/s      18.73 i/B   341.84 i/f (+/- 0.0 %)      3.47 c/B    63.25 c/f (+/- 2.9 %)      5.40 i/c     60.16 b/f      0.11 bm/f      3.49 GHz 
+fastfloat (64, assume nearest)          :  1097.57 MB/s (+/- 3.9 %)    63.07 Mfloat/s      18.16 i/B   331.27 i/f (+/- 0.0 %)      3.03 c/B    55.30 c/f (+/- 3.8 %)      5.99 i/c     59.57 b/f      0.11 bm/f      3.49 GHz 
+fastfloat (32)                          :  1222.11 MB/s (+/- 0.6 %)    70.23 Mfloat/s      15.12 i/B   275.84 i/f (+/- 0.0 %)      2.72 c/B    49.69 c/f (+/- 0.4 %)      5.55 i/c     46.26 b/f      0.10 bm/f      3.49 GHz 
+fastfloat (32, assume nearest)          :  1141.96 MB/s (+/- 3.2 %)    65.62 Mfloat/s      17.71 i/B   323.18 i/f (+/- 0.0 %)      2.91 c/B    53.16 c/f (+/- 3.1 %)      6.08 i/c     59.26 b/f      0.10 bm/f      3.49 GHz 
+UTF-16 volume = 3.86749 MB 
+fastfloat (64)                          :  2088.56 MB/s (+/- 1.1 %)    60.01 Mfloat/s       8.41 i/B   306.79 i/f (+/- 0.0 %)      1.59 c/B    58.11 c/f (+/- 1.0 %)      5.28 i/c     50.74 b/f      0.11 bm/f      3.49 GHz 
+fastfloat (64, unpredictable sign)      :  1745.50 MB/s (+/- 2.0 %)    50.15 Mfloat/s      10.20 i/B   372.19 i/f (+/- 0.0 %)      1.90 c/B    69.51 c/f (+/- 1.8 %)      5.35 i/c     66.15 b/f      0.11 bm/f      3.49 GHz 
+fastfloat (64, assume nearest)          :  1920.90 MB/s (+/- 1.3 %)    55.19 Mfloat/s       9.95 i/B   363.21 i/f (+/- 0.0 %)      1.73 c/B    63.17 c/f (+/- 1.2 %)      5.75 i/c     64.57 b/f      0.12 bm/f      3.49 GHz 
+fastfloat (32)                          :  2198.58 MB/s (+/- 1.1 %)    63.17 Mfloat/s       8.13 i/B   296.51 i/f (+/- 0.0 %)      1.51 c/B    55.15 c/f (+/- 1.0 %)      5.38 i/c     50.26 b/f      0.10 bm/f      3.48 GHz 
+fastfloat (32, assume nearest)          :  2011.54 MB/s (+/- 0.9 %)    57.80 Mfloat/s       9.58 i/B   349.43 i/f (+/- 0.0 %)      1.65 c/B    60.34 c/f (+/- 0.8 %)      5.79 i/c     65.25 b/f      0.10 bm/f      3.49 GHz 
+#### 
+# reading /home/dlemire/ftlcbench/build/gcc/fast_float/benchmarks/data/mesh.txt
+#### 
+# read 73019 lines 
+ASCII volume = 0.536009 MB 
+fastfloat (64)                          :   939.98 MB/s (+/- 5.6 %)   128.05 Mfloat/s      20.91 i/B   160.98 i/f (+/- 0.0 %)      3.54 c/B    27.28 c/f (+/- 5.4 %)      5.90 i/c     31.03 b/f      0.06 bm/f      3.49 GHz 
+fastfloat (64, unpredictable sign)      :   659.70 MB/s (+/- 5.2 %)    89.87 Mfloat/s      29.50 i/B   227.09 i/f (+/- 0.0 %)      5.05 c/B    38.86 c/f (+/- 5.0 %)      5.84 i/c     46.27 b/f      0.07 bm/f      3.49 GHz 
+fastfloat (64, assume nearest)          :   760.61 MB/s (+/- 5.2 %)   103.62 Mfloat/s      25.87 i/B   199.09 i/f (+/- 0.0 %)      4.38 c/B    33.68 c/f (+/- 5.0 %)      5.91 i/c     43.27 b/f      0.07 bm/f      3.49 GHz 
+fastfloat (32)                          :   794.77 MB/s (+/- 2.5 %)   108.27 Mfloat/s      24.00 i/B   184.74 i/f (+/- 0.0 %)      4.19 c/B    32.26 c/f (+/- 2.3 %)      5.73 i/c     34.50 b/f      0.07 bm/f      3.49 GHz 
+fastfloat (32, assume nearest)          :   677.84 MB/s (+/- 5.1 %)    92.34 Mfloat/s      28.94 i/B   222.73 i/f (+/- 0.0 %)      4.91 c/B    37.77 c/f (+/- 5.0 %)      5.90 i/c     46.46 b/f      0.07 bm/f      3.49 GHz 
+UTF-16 volume = 1.07202 MB 
+fastfloat (64)                          :  1862.57 MB/s (+/- 4.9 %)   126.87 Mfloat/s      10.20 i/B   157.04 i/f (+/- 0.0 %)      1.79 c/B    27.53 c/f (+/- 4.6 %)      5.70 i/c     32.66 b/f      0.07 bm/f      3.49 GHz 
+fastfloat (64, unpredictable sign)      :  1325.96 MB/s (+/- 2.4 %)    90.32 Mfloat/s      14.69 i/B   226.16 i/f (+/- 0.0 %)      2.51 c/B    38.67 c/f (+/- 2.1 %)      5.85 i/c     48.10 b/f      0.08 bm/f      3.49 GHz 
+fastfloat (64, assume nearest)          :  1448.26 MB/s (+/- 9.9 %)    98.65 Mfloat/s      13.00 i/B   200.11 i/f (+/- 0.0 %)      2.30 c/B    35.41 c/f (+/- 9.6 %)      5.65 i/c     44.61 b/f      0.07 bm/f      3.49 GHz 
+fastfloat (32)                          :  1638.03 MB/s (+/- 2.7 %)   111.57 Mfloat/s      11.47 i/B   176.51 i/f (+/- 0.0 %)      2.03 c/B    31.31 c/f (+/- 2.4 %)      5.64 i/c     34.77 b/f      0.07 bm/f      3.49 GHz 
+fastfloat (32, assume nearest)          :  1358.34 MB/s (+/- 5.0 %)    92.52 Mfloat/s      14.30 i/B   220.20 i/f (+/- 0.0 %)      2.45 c/B    37.75 c/f (+/- 4.7 %)      5.83 i/c     47.48 b/f      0.08 bm/f      3.49 GHz 
+#### 
+# 100000 prices (random sign, two decimals)
+#### 
+ASCII volume = 0.895172 MB 
+fastfloat (64)                          :   542.81 MB/s (+/- 1.6 %)    60.64 Mfloat/s      22.61 i/B   212.27 i/f (+/- 0.0 %)      6.13 c/B    57.54 c/f (+/- 1.5 %)      3.69 i/c     42.28 b/f      0.60 bm/f      3.49 GHz 
+fastfloat (64, unpredictable sign)      :   466.14 MB/s (+/- 2.4 %)    52.07 Mfloat/s      28.90 i/B   271.30 i/f (+/- 0.0 %)      7.14 c/B    66.99 c/f (+/- 2.3 %)      4.05 i/c     56.78 b/f      0.60 bm/f      3.49 GHz 
+fastfloat (64, assume nearest)          :   491.17 MB/s (+/- 2.8 %)    54.87 Mfloat/s      26.61 i/B   249.77 i/f (+/- 0.0 %)      6.77 c/B    63.57 c/f (+/- 2.5 %)      3.93 i/c     55.28 b/f      0.62 bm/f      3.49 GHz 
+fastfloat (32)                          :   449.48 MB/s (+/- 1.5 %)    50.21 Mfloat/s      26.73 i/B   250.91 i/f (+/- 0.0 %)      7.40 c/B    69.48 c/f (+/- 1.4 %)      3.61 i/c     48.13 b/f      0.70 bm/f      3.49 GHz 
+fastfloat (32, assume nearest)          :   425.11 MB/s (+/- 2.3 %)    47.49 Mfloat/s      30.91 i/B   290.11 i/f (+/- 0.0 %)      7.82 c/B    73.43 c/f (+/- 2.3 %)      3.95 i/c     61.83 b/f      0.71 bm/f      3.49 GHz 
+UTF-16 volume = 1.79034 MB 
+fastfloat (64)                          :  1177.08 MB/s (+/- 1.2 %)    65.75 Mfloat/s      10.56 i/B   198.17 i/f (+/- 0.0 %)      2.82 c/B    53.01 c/f (+/- 1.2 %)      3.74 i/c     42.18 b/f      0.60 bm/f      3.48 GHz 
+fastfloat (64, unpredictable sign)      :  1019.62 MB/s (+/- 2.1 %)    56.95 Mfloat/s      13.86 i/B   260.20 i/f (+/- 0.0 %)      3.26 c/B    61.23 c/f (+/- 2.0 %)      4.25 i/c     56.68 b/f      0.60 bm/f      3.49 GHz 
+fastfloat (64, assume nearest)          :  1079.59 MB/s (+/- 3.2 %)    60.30 Mfloat/s      12.80 i/B   240.27 i/f (+/- 0.0 %)      3.08 c/B    57.79 c/f (+/- 3.2 %)      4.16 i/c     53.28 b/f      0.60 bm/f      3.48 GHz 
+fastfloat (32)                          :   989.49 MB/s (+/- 1.5 %)    55.27 Mfloat/s      12.37 i/B   232.31 i/f (+/- 0.0 %)      3.36 c/B    63.07 c/f (+/- 1.3 %)      3.68 i/c     46.37 b/f      0.70 bm/f      3.49 GHz 
+fastfloat (32, assume nearest)          :   907.71 MB/s (+/- 2.4 %)    50.70 Mfloat/s      14.98 i/B   281.17 i/f (+/- 0.0 %)      3.66 c/B    68.74 c/f (+/- 2.3 %)      4.09 i/c     60.83 b/f      0.70 bm/f      3.49 GHz 
+
+#stderr
+
+#rc 0

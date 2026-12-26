@@ -1,0 +1,22 @@
+diff --git a/include/counters/bench.h b/include/counters/bench.h
+index 9a1b67e..6d228a1 100644
+--- a/include/counters/bench.h
++++ b/include/counters/bench.h
+@@ -40,7 +40,7 @@ struct bench_parameter {
+   /// Minimum total warm-up time in nanoseconds.
+   /// If the total warm-up time (after `min_repeat` iterations) is less than
+   /// this value the number of iterations is increased (up to `max_repeat`).
+-  size_t min_time_ns = 400000000; // 0.4 s
++  size_t min_time_ns = 50000000; // 0.4 s
+ 
+   /// Maximum number of outer iterations.
+   /// Guards against runaway increases when trying to reach `min_time_ns`.
+@@ -170,7 +170,7 @@ event_aggregate bench_impl(Function &&function, size_t min_repeat,
+ 
+ template <class Function>
+ event_aggregate bench(Function &&function, size_t min_repeat = 10,
+-                      size_t min_time_ns = 400'000'000,
++                      size_t min_time_ns = 50000000,
+                       size_t max_repeat = 1000000,
+                       size_t min_time_per_inner_ns = 30000) {
+   static thread_local event_collector collector;

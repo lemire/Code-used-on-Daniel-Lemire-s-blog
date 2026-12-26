@@ -1,0 +1,13 @@
+diff --git a/include/counters/bench.h b/include/counters/bench.h
+index 02a14e4..94c198b 100644
+--- a/include/counters/bench.h
++++ b/include/counters/bench.h
+@@ -29,7 +29,7 @@ typedef struct {
+ static inline counters_bench_parameter counters_bench_parameter_default(void) {
+   counters_bench_parameter p;
+   p.min_repeat = 10;
+-  p.min_time_ns = 400000000; /* 0.4 s */
++  p.min_time_ns = 50000000; /* 0.4 s */
+   p.max_repeat = 1000000;
+   return p;
+ }

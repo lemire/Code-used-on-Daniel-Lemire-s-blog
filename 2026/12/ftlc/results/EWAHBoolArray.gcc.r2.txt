@@ -1,0 +1,112 @@
+# sparsity=1	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+36575728	38	14	1327	62	38661766944
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19429776	30	15	1297	64	38661766944
+
+# sparsity=2	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+35985056	36	15	1245	59	19336783272
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19702668	28	16	1279	62	19336783272
+
+# sparsity=3	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+33696640	42	18	1022	55	9677294112
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19632816	31	20	1144	64	9677294112
+
+# sparsity=4	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+34314968	43	19	1004	56	4853824152
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+20395872	41	23	1209	70	4853824152
+
+# sparsity=5	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+32756496	48	23	755	55	2454713680
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+20678424	44	26	1085	74	2454713680
+
+# sparsity=6	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+30375416	49	25	498	51	1280310852
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+20287836	45	28	878	76	1280310852
+
+# sparsity=7	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+29434536	48	26	488	43	1347420118
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19986528	45	28	841	64	1347420118
+
+# sparsity=8	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+30550440	48	26	672	45	2689597440
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+20782124	48	31	1003	67	2689597440
+
+# sparsity=9	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+32307728	40	21	1041	55	5373943672
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19857472	36	24	1306	63	5373943672
+
+# sparsity=10	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+32947496	40	17	1176	58	10742661000
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19028876	36	21	1315	61	10742661000
+
+# sparsity=11	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+35714296	33	15	1407	66	21480074950
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19535520	32	17	1457	69	21480074950
+
+# sparsity=12	# generating data...
+# generating data...ok
+# 64 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+36604504	35	13	1489	71	42954913554
+# 32 bits
+# displaying size, creation time, convert to array time, OR time, AND time, and a bogus value 
+19364252	24	14	1476	71	42954913554
+
+
+#stderr
+
+#rc 0

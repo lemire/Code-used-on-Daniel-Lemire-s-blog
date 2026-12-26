@@ -1,0 +1,22 @@
+diff --git a/benchmarks/benchmark.cpp b/benchmarks/benchmark.cpp
+index dd4b64b..a822486 100644
+--- a/benchmarks/benchmark.cpp
++++ b/benchmarks/benchmark.cpp
+@@ -95,7 +95,7 @@ unsigned int ZRandom::getValue() {
+ class UniformDataGenerator {
+ public:
+   UniformDataGenerator(
+-      unsigned int seed = static_cast<unsigned int>(time(NULL)))
++      unsigned int seed = static_cast<unsigned int>(12345))
+       : rand(seed) {}
+ 
+   vector<uint32_t> generateDenseUniform(uint32_t N, uint32_t Max) {
+@@ -140,7 +140,7 @@ class ClusteredDataGenerator {
+ public:
+   UniformDataGenerator unidg;
+   ClusteredDataGenerator(
+-      unsigned int seed = static_cast<unsigned int>(time(NULL)))
++      unsigned int seed = static_cast<unsigned int>(12345))
+       : unidg(seed) {}
+ 
+   vector<uint32_t> generateDenseClustered(uint32_t N, uint32_t Max) {

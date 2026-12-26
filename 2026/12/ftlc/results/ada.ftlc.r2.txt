@@ -1,0 +1,10 @@
+url_aggregator 60.8 ns/url
+# 100031 urls 99999 ok 8688500 href bytes
+url 108.6 ns/url
+# 99999 ok 8688500 href bytes
+can_parse 23.8 ns/url
+# 99999 ok
+
+#stderr
+
+#rc 0
